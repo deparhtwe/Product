@@ -20,8 +20,8 @@ public partial class Product
 
     public string? Status { get; set; }
 
-    [JsonIgnore]
+    // [JsonIgnore]
     public virtual Brand? Brand { get; set; }
-    [JsonIgnore]
+    // [JsonIgnore]
     public virtual SubCategory? Subcategory { get; set; }
 }

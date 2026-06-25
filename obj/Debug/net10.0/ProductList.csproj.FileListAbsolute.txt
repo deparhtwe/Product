@@ -121,3 +121,4 @@
 /home/vix/ProductList/obj/Debug/net10.0/ProductList.pdb
 /home/vix/ProductList/obj/Debug/net10.0/ProductList.genruntimeconfig.cache
 /home/vix/ProductList/obj/Debug/net10.0/ref/ProductList.dll
+/home/vix/ProductList/obj/Debug/net10.0/ProductList.sourcelink.json

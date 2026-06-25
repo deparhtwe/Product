@@ -25,7 +25,7 @@ public class ProductController : ControllerBase
     }
 
     [HttpPost("/addProduct")]
-    public async Task<ActionResult> AddProduct(Product product)
+    public async Task<ActionResult> AddProduct([FromBody] Product product)
     {
         using (var context = new AppDbContext())
         {
@@ -53,7 +53,7 @@ public class ProductController : ControllerBase
     }
 
     [HttpPut("/updateProduct/{id}")]
-    public async Task<ActionResult> UpdateProduct(Product product, int id)
+    public async Task<ActionResult> UpdateProduct([FromBody] Product product, int id)
     {
         using (var context = new AppDbContext())
         {
@@ -91,11 +91,25 @@ public class ProductController : ControllerBase
     {
         using (var context = new AppDbContext())
         {
-            var products = await (from product in context.Products join brand in context.Brands on product.BrandId equals brand.Id join subcategory in context.SubCategories on product.SubcategoryId equals subcategory.Id join category in context.Categories on subcategory.CategoryId equals category.Id select new { Product_Name = product.Name, Product_Price = product.Price, Brand = brand.Name, Category = category.Name, SubCategory = subcategory.Name }).ToListAsync();
+            var products = await (from product in context.Products join brand in context.Brands on product.BrandId equals brand.Id join subcategory in context.SubCategories on product.SubcategoryId equals subcategory.Id join category in context.Categories on subcategory.CategoryId equals category.Id select new {Product_Id=product.Id, Product_Name = product.Name, Product_Price = product.Price, Brand = brand.Name, Category = category.Name, SubCategory = subcategory.Name }).ToListAsync();
 
-
+            
             if (products == null) return BadRequest("Product List is empty!!");
+            // Console.WriteLine(products);
+            return Ok(products);
+        }
+    }
 
+    [HttpGet("/getProductsItemsById")]
+    public async Task<ActionResult<IEnumerable<Product>>> GetProductsItemsById(int id)
+    {
+        using (var context = new AppDbContext())
+        {
+            var products = await (from product in context.Products join brand in context.Brands on product.BrandId equals brand.Id join subcategory in context.SubCategories on product.SubcategoryId equals subcategory.Id join category in context.Categories on subcategory.CategoryId equals category.Id where product.Id==id.ToString() select new {Product_Id=product.Id, Product_Name = product.Name, Product_Price = product.Price, Brand = brand.Name, Category = category.Name, SubCategory = subcategory.Name }).ToListAsync();
+
+            
+            if (products == null) return BadRequest("Product List is empty!!");
+            // Console.WriteLine(products);
             return Ok(products);
         }
     }
