@@ -1,5 +1,6 @@
 /home/vix/ProductList/bin/Debug/net10.0/appsettings.Development.json
 /home/vix/ProductList/bin/Debug/net10.0/appsettings.json
+/home/vix/ProductList/bin/Debug/net10.0/dotnet-tools.json
 /home/vix/ProductList/bin/Debug/net10.0/ProductList.staticwebassets.endpoints.json
 /home/vix/ProductList/bin/Debug/net10.0/ProductList
 /home/vix/ProductList/bin/Debug/net10.0/ProductList.deps.json
@@ -106,6 +107,7 @@
 /home/vix/ProductList/obj/Debug/net10.0/ProductList.csproj.CoreCompileInputs.cache
 /home/vix/ProductList/obj/Debug/net10.0/ProductList.MvcApplicationPartsAssemblyInfo.cs
 /home/vix/ProductList/obj/Debug/net10.0/ProductList.MvcApplicationPartsAssemblyInfo.cache
+/home/vix/ProductList/obj/Debug/net10.0/ProductList.sourcelink.json
 /home/vix/ProductList/obj/Debug/net10.0/rjimswa.dswa.cache.json
 /home/vix/ProductList/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
 /home/vix/ProductList/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
@@ -121,4 +123,3 @@
 /home/vix/ProductList/obj/Debug/net10.0/ProductList.pdb
 /home/vix/ProductList/obj/Debug/net10.0/ProductList.genruntimeconfig.cache
 /home/vix/ProductList/obj/Debug/net10.0/ref/ProductList.dll
-/home/vix/ProductList/obj/Debug/net10.0/ProductList.sourcelink.json
